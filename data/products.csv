@@ -1,0 +1,9 @@
+product_id,product_name,category,price,active
+P0001,House Lager,Drinks,4.20,true
+P0002,Still Water,Drinks,1.80,true
+P0003,Margherita Pizza,Food,9.50,true
+P0004,Halloumi Fries,Food,6.00,true
+P0005,Espresso,Hot Drinks,2.40,true
+P0006,Flat White,Hot Drinks,3.10,true
+P0007,Seasonal Special,Food,11.00,false
+P0008,Gift Card,Other,25.00,true

@@ -1,0 +1,11 @@
+customer_id,full_name,email,site_id,country,created_date
+C0001,Alice Turner,alice.turner@example.com,S001,GB,2025-01-01
+C0002,Brian Hughes,brian.hughes@example.com,S002,GB,2025-01-04
+C0003,Chloe Mason,chloe.mason@example.com,S003,GB,2025-01-07
+C0004,Daniel Reed,daniel.reed@example.ie,S004,IE,2025-01-10
+C0005,Ella Brooks,ella.brooks@example.com,S001,GB,2025-02-13
+C0006,Faisal Khan,faisal.khan@example.com,S002,GB,2025-02-16
+C0007,Grace Niamh,grace.niamh@example.com,S003,GB,2025-02-19
+C0008,Henry Cole,henry.cole@example.ie,S004,IE,2025-02-22
+C0009,Isla Murphy,isla.murphy@example.com,S001,GB,2025-03-25
+C0010,Jacob Stone,jacob.stone@example.com,S002,GB,2025-03-28
